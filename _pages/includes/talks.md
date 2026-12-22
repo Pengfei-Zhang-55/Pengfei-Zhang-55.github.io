@@ -1,5 +1,5 @@
 # <i class="fas fa-comment-dots"></i> Talks
-- *2026.12.13*, [第九届图像计算与数字医学国际研讨会（ISICDM 2026）](https://mp.weixin.qq.com/s/3XVuBpbqDxr1wfpnsAixsQ)
+- *2026.12.13*, [第九届图像计算与数字医学国际研讨会（ISICDM 2026）上作报告](https://mp.weixin.qq.com/s/3XVuBpbqDxr1wfpnsAixsQ)
 - *2026.10.29*, [参加“中医药交叉创新”全国博士后学术交流活动并作报告](https://mp.weixin.qq.com/s/FYSLFkULCpV9LIGvsYRhqw)
 - *2026.4.24*, 第五届中国智能感知与融合大会医学数据智能融合特邀报告
 - *2025.11.30*, [数智中医理论与临床应用高级研修班特邀报告](https://mp.weixin.qq.com/s/mK2iK6AFy-G_8aGu7T4gkA)
